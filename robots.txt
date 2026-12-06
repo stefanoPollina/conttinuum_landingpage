@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stefanopollina.github.io/conttinuum_landingpage/sitemap.xml
