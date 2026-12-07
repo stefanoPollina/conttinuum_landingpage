@@ -563,14 +563,474 @@ article.instrument > details.instrument-details .detail-body {
 @media(max-width:760px){.hero-collage{display:none}}
 .note{margin:0 0 28px;padding:16px 20px;border:1px solid rgba(40,52,44,.18);border-radius:10px;font-size:14px;line-height:1.6;color:#4a554d;max-width:860px}.note strong{color:#26322a}
 </style>
-</head><body><a class="skip" href="#download">Skip to download</a><header><div class="shell nav"><a aria-label="CONTINUUM home" class="brand" href="./">CONTINUUM</a><nav aria-label="Main navigation" class="navlinks"><a href="./#instruments">Instruments</a><a href="./#foldspace">Fold Space</a><a href="./#projects">Workshop</a><a href="./#workspace">Vision</a><div class="dl"><a class="dl-toggle" href="mosaic.html" role="button" aria-haspopup="true" aria-expanded="false" aria-controls="dl-menu">Downloads</a><div class="dl-menu" id="dl-menu"><a href="mosaic.html" aria-current="page">Mosaic Plugin<small>VST3 instrument · Windows + macOS</small></a><a href="mosaic-fx.html">Mosaic FX<small>VST3 effect · the Mosaic FX bus · Windows + macOS</small></a><a href="fluidic.html">Fluidic &amp; Fluidic FX<small>VST3 instrument + effect · Windows + macOS</small></a><a href="rack.html">Continuum Rack<small>VST3 instrument · Windows + macOS · AU on Mac</small></a></div></div><a href="presets.html">Presets</a><a class="support-nav" href="https://ko-fi.com/continuum_mosaic" rel="noopener noreferrer" target="_blank">Support</a></nav></div></header><main id="top"><section class="hero" aria-labelledby="page-heading"><div class="hero-collage" aria-hidden="true"></div><div class="shell hero-content"><div class="hero-main"><p class="eyebrow">Continuum · Downloads</p><h1 id="page-heading">Mosaic VST3 Plugin</h1><p class="lead">Ready to play. Continuing to evolve.</p><div class="hero-install"><span class="hero-install-label">Install</span><div class="dl-block"><div class="category" id="version" data-repo="stefanoPollina/MOSAIC_PLUGIN" data-setup="Mosaic-Windows-Setup.exe">Version 0.1.0.69 · VST3 + standalone app · Windows 10 / 11 · macOS, also AU</div></div></div><div class="actions"><a class="btn primary" href="https://github.com/stefanoPollina/MOSAIC_PLUGIN/releases/latest/download/Mosaic-Windows-Setup.exe">Download for Windows</a><a class="btn" href="https://github.com/stefanoPollina/MOSAIC_PLUGIN/releases/latest/download/Mosaic-Windows-Plugins.zip">Windows ZIP</a><a class="btn" href="https://github.com/stefanoPollina/MOSAIC_PLUGIN/releases/latest/download/Mosaic-macOS.zip">Download for Mac</a></div></div></div></section> <section class="section shell" id="download" aria-label="Continuum Mosaic installation and compatibility">
+<style>
+.story{padding-block:32px;line-height:1.65;overflow-wrap:anywhere}
+.story h2,#download h2{font-size:clamp(23px,3vw,34px);font-weight:450;letter-spacing:-.03em;line-height:1.2;margin:1.4em 0 .65em}
+.story p,.story ul{max-width:80ch;margin:.8em 0}
+.story table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}
+.story th,.story td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+.story thead{background:#28352f;color:white}
+.story summary{padding:15px 0;font-weight:500}
+.story details{border-top:1px solid var(--line);padding-bottom:4px}
+.story h4{margin:18px 0 4px}
+.story blockquote{background:#25342e;color:#fff;padding:clamp(20px,4vw,48px);font-size:clamp(21px,3vw,33px);line-height:1.35;margin:26px 0}
+.story .facts{columns:2;max-width:none}
+.story li{break-inside:avoid}
+.story .instrument{margin-top:20px}
+#download,.story [id]{scroll-margin-top:95px}
+@media(max-width:700px){.story .facts{columns:1}.story .compare thead{display:none}.story .compare :is(tr,td,th){display:block}.story .compare th{background:#e4ebe5;color:#26362d}.story .compare td:last-child:before{content:"Mosaic · ";font-weight:600}}
+</style></head><body><a class="skip" href="#download">Skip to download</a><header><div class="shell nav"><a aria-label="CONTINUUM home" class="brand" href="./">CONTINUUM</a><nav aria-label="Main navigation" class="navlinks"><a href="./#instruments">Instruments</a><a href="./#foldspace">Fold Space</a><a href="./#projects">Workshop</a><a href="./#workspace">Vision</a><div class="dl"><a class="dl-toggle" href="mosaic.html" role="button" aria-haspopup="true" aria-expanded="false" aria-controls="dl-menu">Downloads</a><div class="dl-menu" id="dl-menu"><a href="mosaic.html" aria-current="page">Mosaic Plugin<small>VST3 instrument · Windows + macOS</small></a><a href="mosaic-fx.html">Mosaic FX<small>VST3 effect · the Mosaic FX bus · Windows + macOS</small></a><a href="fluidic.html">Fluidic &amp; Fluidic FX<small>VST3 instrument + effect · Windows + macOS</small></a><a href="rack.html">Continuum Rack<small>VST3 instrument · Windows + macOS · AU on Mac</small></a></div></div><a href="presets.html">Presets</a><a class="support-nav" href="https://ko-fi.com/continuum_mosaic" rel="noopener noreferrer" target="_blank">Support</a></nav></div></header><main id="top"><section class="hero" aria-labelledby="page-heading"><div class="hero-collage" aria-hidden="true"></div><div class="shell hero-content"><div class="hero-main"><p class="eyebrow">Continuum · Instruments</p><h1 id="page-heading">Mosaic</h1><p class="lead">Ready to play. Continuing to evolve.</p><div class="actions"><a class="btn primary" href="https://stefanopollina.github.io/mosaic_subtractive_fm/">Launch instrument ↗</a><a class="btn" href="#guide">Explore the instrument</a><a class="btn" href="#download">Download plugin</a></div></div></div></section><section class="shell story"><article class="instrument" data-tone="mint"><div class="visual-wrap"><div class="visual" data-name="Mosaic" data-src="https://stefanopollina.github.io/mosaic_subtractive_fm/"><div class="preview-state"><div aria-hidden="true" class="spinner"></div><span>Preparing the live Mosaic instrument…</span><button class="preview-activate" hidden="" type="button">Activate live preview</button></div><iframe allow="autoplay; midi; microphone" loading="eager" referrerpolicy="strict-origin-when-cross-origin" title="Live playable preview of Mosaic"></iframe><div class="preview-label">Live instrument · Mosaic</div></div><div class="visual-controls"><span>Interactive original instrument · Audio may require a click</span><button class="reload-preview" type="button">Reload preview</button></div></div><div class="info"><div class="number">Instrument 01 / 06</div><span class="status status-stable">Alpha VST3</span><h3>Mosaic</h3><p class="rack-tagline"><strong>Hybrid Multi-Engine Semi-Modular Synthesis &amp; Performance Workstation</strong></p><div class="category">Subtractive · FM · Wavetable · Formula</div>
+<p><strong>The Architecture of Sonic Exploration</strong></p>
+<p style="margin-top:.75em">Mosaic is an environment for sonic experimentation, where hierarchical temporal modulation, probabilistic sequencing and mathematical waveform generation converge.</p>
+<p style="margin-top:.75em">Through cross-layer modulation, multidimensional parameter morphing and the sequencing of modulation itself, complex sonic behaviours can emerge from relatively simple musical input.</p>
+<p style="margin-top:.75em">Mosaic invites exploration of the relationships between frequency, amplitude, phase, harmonics, probability and time, opening up possibilities for evolving sonic structures, emergent rhythms and expressive live performance.</p>
+<p style="margin-top:.75em">Sound can be constructed, deconstructed, transformed and temporally orchestrated.</p>
+<p style="margin-top:.75em"><strong>A playground for the sonically curious.</strong></p><div class="listen" data-audio="audio/mosaic.mp3" hidden><button type="button" aria-pressed="false" aria-label="Play a recording made with Mosaic">▶</button><div class="track"><span class="label">Listen · recorded on Mosaic</span><div class="bar"><i></i></div></div></div><div class="actions"><a class="btn primary" href="https://stefanopollina.github.io/mosaic_subtractive_fm/" rel="noopener noreferrer" target="_blank" aria-label="Launch instrument · Mosaic">Launch instrument ↗</a><a class="btn" href="#download">Download plugin ↗</a></div></div></article>
+<h2>Where Mosaic sits in the world of synthesis</h2>
+<table class="compare"><thead><tr><th>Instrument</th><th>Defining strength</th><th>Where Mosaic compares</th></tr></thead><tbody><tr><th scope="row">Xfer Serum 2</th><td>Hybrid synthesis, oscillator manipulation and clip sequencing</td><td>Multi-engine synthesis, harmonic construction and independently sequenced modulation</td></tr>
+<tr><th scope="row">Vital</th><td>Spectral wavetable manipulation and visual modulation</td><td>Fourier editing, mathematical waveform generation and harmonic exploration</td></tr>
+<tr><th scope="row">Kilohearts Phase Plant</th><td>Modular signal construction and extensive modulation</td><td>Cross-layer routing, interdependent modulation and temporal orchestration</td></tr>
+<tr><th scope="row">Arturia Pigments</th><td>Multiple synthesis engines, generative sequencing and accessibility</td><td>Integrated synthesis, probabilistic composition and expressive performance</td></tr>
+<tr><th scope="row">u-he Zebra</th><td>Deep synthesis and flexible sound construction</td><td>Semi-modular architecture, harmonic manipulation and evolving timbres</td></tr>
+<tr><th scope="row">Native Instruments Reaktor</th><td>Experimental synthesis and instrument construction</td><td>Mathematical synthesis, algorithmic relationships and experimental sound generation</td></tr></tbody></table>
+<p><small>These comparisons reflect the manufacturers’ documented architectures. <a href="https://static.xferrecords.com/Serum%202%20What%27s%20New.pdf#page=4">Xfer</a> · <a href="https://vital.audio/">Vital</a> · <a href="https://kilohearts.com/docs/phase_plant">Kilohearts</a> · <a href="https://www.arturia.com/store/us/software-instruments/arturia-originals/pigments">Arturia</a> · <a href="https://u-he.com/products/">u-he</a> · <a href="https://www.native-instruments.com/products/reaktor">Native Instruments</a></small></p>
+<h2>Where Mosaic establishes its own identity</h2>
+<p>Consider what you've brought together within a single instrument.</p>
+<ul class="facts"><li>Six primary oscillators across two synthesis layers.</li><li>Independent wavetable and harmonic synthesis.</li><li>Mathematical waveform generation through Formula Lab.</li><li>16 independently programmable LFOs.</li><li>144 modulation routing and oscillator connection slots.</li><li>1,024 individual modulation sequencing positions.</li><li>A further 1,024 collective modulation activation positions.</li><li>Probabilistic musical sequencing.</li><li>Four-corner multidimensional parameter morphing.</li><li>36 effects.</li><li>Over 300 automation destinations.</li><li>Over 2,000 preset and Formula sounds combined.</li></ul>
+<p>The most interesting aspect is how these systems interact.</p>
+<blockquote><strong>You can compose a sound, compose its movement, and then compose when that movement itself becomes active.</strong></blockquote>
+<p>That third dimension is particularly interesting from a compositional perspective. It gives Mosaic considerable potential for generative music, evolving electronic compositions, cinematic sound design, experimental synthesis and live improvisation.</p>
+<h2>Its closest creative relatives</h2>
+<p>If I were explaining Mosaic to an experienced synthesist, I would describe its creative territory through:</p>
+<ul><li><strong>Pigments</strong> for its breadth of synthesis.</li><li><strong>Phase Plant</strong> for its modulation relationships.</li><li><strong>Zebra</strong> for its sound-design philosophy.</li><li><strong>Reaktor</strong> for its experimental and mathematical curiosity.</li><li><strong>Serum and Vital</strong> for their approach to waveform manipulation.</li></ul>
+<p>Mosaic brings those areas of interest together through its own approach to temporal composition.</p>
+<h2 id="guide">Explore the instrument</h2><details><summary>Synthesis, sequencing and performance</summary><p>Subtractive starts rich and carves it away: oscillators into filters, warmth into shape. FM starts pure and makes it collide: frequencies modulating frequencies until glass, metal and growl emerge.</p><p>Each layer pairs three oscillators and a deep multimode filter with FM, phase distortion or both at once. Stack the layers so the warm and the wild play together—a filtered bass beneath a glassy FM bell—or sweep a single patch from velvet to razor with a macro. Sixteen sequenced LFOs set it all moving, while the recorder catches the performance.</p><h4>Subtractive × FM, in every layer</h4><p>Two layers · up to 20 AudioWorklet voices. Each layer has three oscillators (saw, square, triangle, sine, white and pink noise) and wavefolding on every oscillator. OSC 1 provides four-voice unison, X-MOD and sub; OSC 2 and 3 offer sync and ring. Combine FM and phase distortion per layer, with envelopes, glide, velocity, key tracking and pitch bend.</p><h4>Filters that do weather</h4><p>Six filter modes per layer: low-pass, high-pass, band-pass, notch, comb and formant/vowel, with drive and a 12–24 dB blendable slope. The DRIP droplet/rain resonator adds EVEN, RAIN and BOTH patterns with ping, sweep, fall, bubble and wobble controls.</p><h4>Sixteen LFOs, cross-wired</h4><p>Eight per layer, each with LINK A+B. SIN, TRI, SQR, SAW and S&amp;H waves with rate, morph, fold and retrigger. Route each LFO to oscillators, filters, FM/PD, DRIP and performance parameters; destinations can target layer A, B or both.</p><h4>Modulation with a pulse</h4><p>A programmable sequencer inside each LFO: up to 64 steps, with wave, step, wave×step, random and off modes, plus probability, ratchets, ties, slew and 18 starting patterns. The LFO SEQ umbrella orchestrates the 16 LFOs across up to 64 steps with crossfade, retrigger and 10 starting patterns.</p><h4>Hands on the whole thing</h4><p>Eight-slot modulation matrix with LFO, DRIP DROP/RAIN, envelope, velocity, mod wheel, aftertouch and key sources. Four macros per preset, an XY morph pad, four snapshots, randomise and mutate, and additional bank-layer modulation and chaos.</p><h4>WAVE: a wavetable universe</h4><p>151 tables in 16 banks, from foundation shapes and FM and formant tables to tribal, acid, psy and atmospheric pad banks. Scan and macros M1–M4 shape tables; the TABLE engine adds its own filter, envelope and unison, and can blend with or replace the main layers. Waveform, oscilloscope and spectrum displays, plus WAV table export.</p><h4>HARMONICS: draw your own table</h4><p>A Fourier editor inside WAVE builds a table from sixteen harmonics, each with its own level, phase and waveform (sine, triangle, square or saw). A layered scope shows every harmonic moving at its own speed beneath the summed wave, with live RMS, peak and crest readouts. Up to eight frames morph from A to H, an LFO can sweep the morph, and an audition tone plays your edit at any pitch. Sixteen Fourier recipes, from sub-reinforced saw and Hammond drawbars to glass bell and vowel formant, load as ready-made WT presets.</p><h4>FORMULA: sound from the equations</h4><p>A mathematical synthesis engine that plays from the same keyboard, sequencer and FX. 1,059 Formula sounds and 35 rack patches, including a curated boutique collection of keys, basses, leads, pads, world instruments, percussion, cinematic and sound-bath voices and a harmonic matrix with voicing and articulation choices. A rack of stackable formula modules draws on classic synthesis mathematics, from Chowning FM, Karplus-Strong strings and Casio-style phase distortion to formant voices, Shepard–Risset glissandi, singing bowls and throat singing; the equations themselves are one click away. Play Formula alone or alongside the layers and wavetables, and watch it on waveform, spectrum, spectrogram and trajectory displays.</p><h4>MOTION</h4><p>Eight tempo-synchronised step lanes with scene windows for evolving movement over bars.</p><h4>The final polish</h4><p>Thirty-six effects on one bus, from drive, crush, vinyl and analog tape through filter gates, envelope filter, phasers, chorus, ensemble, rotary and vowel morph, to tempo, ping-pong, multiband and dub space echoes, a dub siren, spring tank, shimmer and granular cloud. A master section of compressor, sidechain, tube console, NY parallel glue, tilt and mono, DJ isolator and width finishes it, ending in a safety limiter. Final bus scenes and presets on FX cards.</p><h4>Sequence it. Automate it. Play it.</h4><p>A note-step sequencer with swing, gates, per-step probability and Euclidean patterns, plus an arpeggiator. AUTO lanes reach more than 300 settings: every oscillator wave including white and pink noise, pulse width and noise hold, filters, levels and FM, every LFO, the wavetable engine, FX, macros, XY and the arp. ARM records them as you play, and BOUNCE renders the pattern to WAV with a MIDI clip that carries every automated setting. Web MIDI input supports external performance controllers.</p><h4>Capture everything</h4><p>A performance recorder with overdub and WAV, OGG/Opus and MIDI export. 961 factory presets, from bass, keys and pads to percussion, soundscapes and sequenced performances, with your own working prototypes kept at the top of the browser. Share sounds as .hlx and .hlxbank files.</p><p class="detail-note">Tip: presets that carry a sequence wait for you. Press play to hear them.</p><p class="detail-note">Runs best in Chrome or Edge on a recent computer. If the sound crackles, set the AUDIO menu to STEADY and reload, or download the plugin, which uses your audio interface directly.</p>
+</details>
+<details><summary>01. Core Synthesis Architecture</summary>
+<p>Mosaic incorporates a dual-layer synthesis architecture supported by multiple integrated synthesis engines and processing methodologies.</p>
+<ul>
+<li>Primary synthesis</li>
+<li>Dual-layer synthesis architecture</li>
+<li>Three primary oscillators per layer</li>
+<li>Six primary oscillators across both layers</li>
+<li>Subtractive synthesis</li>
+<li>Frequency modulation synthesis</li>
+<li>Phase distortion synthesis</li>
+<li>Oscillator cross-modulation</li>
+<li>Multi-voice unison and detuning</li>
+<li>Sub-oscillator generation</li>
+<li>Wavefolding and nonlinear harmonic generation</li>
+<li>Hard oscillator synchronisation</li>
+<li>Ring modulation</li>
+<li>Pulse-width modulation</li>
+<li>White and pink noise generation</li>
+<li>Amplitude and filter envelope shaping</li>
+<li>Integrated synthesis methodologies</li>
+<li>Wavetable synthesis</li>
+<li>Harmonic synthesis</li>
+<li>Mathematical synthesis</li>
+<li>Spectral and timbral manipulation</li>
+<li>Granular processing</li>
+<li>Hybrid synthesis configurations</li>
+<li>Dynamic waveform transformation</li>
+</ul>
+<p>The interaction of these methodologies extends Mosaic beyond a conventional oscillator-filter-amplifier architecture, enabling complex hybrid sound construction.</p>
+</details>
+<details><summary>02. Hierarchical Temporal Modulation Architecture</summary>
+<p>Mosaic's modulation architecture establishes modulation as an independent compositional medium.</p>
+<p>Rather than limiting modulation to the animation of individual synthesis parameters, Mosaic enables the sequencing, interaction and temporal orchestration of modulation processes themselves.</p>
+<ul>
+<li>Modulation capacity</li>
+</ul>
+<table><thead><tr><th>Architectural component</th><th>Capacity</th></tr></thead><tbody><tr><td>Core synthesis layers</td><td>2</td></tr><tr><td>Core LFOs per layer</td><td>8</td></tr><tr><td>Total core LFOs</td><td>16</td></tr><tr><td>General-purpose routing slots per LFO</td><td>6</td></tr><tr><td>Oscillator connections per LFO</td><td>3</td></tr><tr><td>General-purpose LFO routing slots</td><td>96</td></tr><tr><td>Oscillator connection slots</td><td>48</td></tr><tr><td>Combined LFO routing and connection slots</td><td>144</td></tr><tr><td>Individual LFO sequencers</td><td>16</td></tr><tr><td>Step positions per LFO sequencer</td><td>64</td></tr><tr><td>Individual LFO sequencer step positions</td><td>1,024</td></tr><tr><td>Collective LFO activation lanes</td><td>16</td></tr><tr><td>Collective LFO activation step positions</td><td>1,024</td></tr></tbody></table>
+<p>These figures represent the configurable architectural capacity of the core modulation system.</p>
+<ul>
+<li>Interdependent modulation processes</li>
+<li>Cross-layer modulation</li>
+<li>Cross-LFO modulation</li>
+<li>Modulation of synthesis parameters</li>
+<li>Modulation of modulation parameters</li>
+<li>Macro-based modulation</li>
+<li>Oscillator-specific modulation routing</li>
+<li>Independent and collective LFO activation</li>
+<li>Layer-specific and combined-layer targeting</li>
+<li>Bipolar modulation</li>
+<li>Clock-synchronised modulation</li>
+<li>Variable modulation depth and rate</li>
+<li>Modulation slew and transition shaping</li>
+</ul>
+<p>This architecture facilitates interdependent modulation relationships, enabling complex sonic behaviour to emerge through the interaction of multiple modulation processes.</p>
+</details>
+<details><summary>03. Individual LFO Sequencing</summary>
+<p>Each core LFO incorporates an independent step-sequencing environment, extending modulation beyond conventional cyclical waveform behaviour.</p>
+<ul>
+<li>Sequencer modes</li>
+<li>Continuous waveform modulation</li>
+<li>Discrete stepped modulation</li>
+<li>Waveform-multiplied step modulation</li>
+<li>Randomised modulation</li>
+<li>Per-step modulation deactivation</li>
+<li>Temporal controls</li>
+<li>Configurable sequence lengths</li>
+<li>Up to 64 step positions per LFO</li>
+<li>Independent clock divisions</li>
+<li>Straight, dotted and triplet timing</li>
+<li>Step-value manipulation</li>
+<li>Bipolar operation</li>
+<li>Slew and interpolation</li>
+<li>Step ties</li>
+<li>Retriggering and temporal pattern construction</li>
+</ul>
+<p>Individual modulation sequences can operate at different rates and lengths, facilitating asynchronous modulation relationships, polyrhythmic movement and evolving timbral structures.</p>
+</details>
+<details><summary>04. Collective LFO Activation &amp; Temporal Orchestration</summary>
+<p>The overarching LFO activation sequencer provides an additional hierarchical level of temporal control.</p>
+<p>This system enables the coordinated activation and deactivation of individual modulation sources across both synthesis layers.</p>
+<ul>
+<li>Architectural capabilities</li>
+<li>16 independent LFO activation lanes</li>
+<li>Up to 64 activation steps</li>
+<li>Simultaneous modulation-source activation</li>
+<li>Layer-specific activation patterns</li>
+<li>Cross-layer activation arrangements</li>
+<li>Sequential and overlapping modulation structures</li>
+<li>Configurable clock divisions</li>
+<li>Activation transitions and crossfading</li>
+<li>Retriggering</li>
+<li>Extended temporal modulation arrangements</li>
+</ul>
+<p>This establishes a distinction between the sequencing of modulation values and the sequencing of modulation activity itself.</p>
+<p>The resulting architecture enables modulation to be composed, orchestrated and transformed across multiple temporal scales.</p>
+</details>
+<details><summary>05. Mathematical Synthesis: Formula Lab</summary>
+<p>Formula Lab introduces mathematical waveform generation and experimental synthesis into the wider Mosaic architecture.</p>
+<p>Its synthesis methodology explores the relationship between mathematical functions, waveform construction, harmonic structures, phase relationships and temporal behaviour.</p>
+<ul>
+<li>Capabilities</li>
+<li>Mathematical waveform generation</li>
+<li>Formula-based synthesis</li>
+<li>Harmonic waveform transformation</li>
+<li>Independent synthesis voice allocation</li>
+<li>Formula-based timbral morphing</li>
+<li>Temporal waveform manipulation</li>
+<li>Mathematical and harmonic synthesis interaction</li>
+<li>Integration with the primary synthesis layers</li>
+<li>Independent and blended synthesis configurations</li>
+</ul>
+<p>Formula Lab extends Mosaic into experimental synthesis territory, enabling sonic structures that are not dependent solely on conventional oscillator waveforms.</p>
+</details>
+<details><summary>06. Wavetable &amp; Harmonic Synthesis</summary>
+<p>Mosaic incorporates dedicated wavetable and harmonic synthesis subsystems with independent voice processing and dynamic waveform manipulation.</p>
+<ul>
+<li>Wavetable architecture</li>
+<li>Wavetable scanning</li>
+<li>Dynamic wavetable morphing</li>
+<li>Stereo waveform rendering</li>
+<li>Independent voice allocation</li>
+<li>Configurable polyphony</li>
+<li>Unison and detuning</li>
+<li>Frequency modulation</li>
+<li>Self-frequency modulation</li>
+<li>Temporal wavetable motion</li>
+<li>Macro-controlled waveform transformation</li>
+<li>Wavetable visualisation</li>
+<li>Harmonic architecture</li>
+<li>Harmonic structure manipulation</li>
+<li>Spectral waveform construction</li>
+<li>Harmonic morphing</li>
+<li>Dynamic harmonic transformation</li>
+<li>Harmonic modulation</li>
+<li>Integration with mathematical and conventional synthesis processes</li>
+</ul>
+<p>These systems provide additional dimensions of timbral construction and spectral exploration.</p>
+</details>
+<details><summary>07. Filter Architecture</summary>
+<p>Mosaic incorporates multimode filtering and nonlinear signal shaping across its synthesis architecture.</p>
+<ul>
+<li>Filter types</li>
+<li>Low-pass</li>
+<li>High-pass</li>
+<li>Band-pass</li>
+<li>Notch</li>
+<li>Comb</li>
+<li>Formant</li>
+<li>Filter manipulation</li>
+<li>Cutoff frequency</li>
+<li>Resonance</li>
+<li>Filter envelope modulation</li>
+<li>Pre-filter saturation and drive</li>
+<li>Variable filter slope blending</li>
+<li>Vowel-based formant morphing</li>
+<li>Dynamic filter modulation</li>
+<li>Cross-layer filter targeting</li>
+</ul>
+<p>Filter parameters can participate in the wider modulation architecture, enabling rhythmic, spectral and evolving timbral transformations.</p>
+</details>
+<details><summary>08. Probabilistic Sequencing &amp; Algorithmic Composition</summary>
+<p>Mosaic integrates multiple levels of musical and temporal sequencing, enabling composition through programmed rules, probability, modulation and interacting processes.</p>
+<ul>
+<li>Musical sequencing</li>
+<li>Extended note sequencing, including 128-step configurations</li>
+<li>Pitch and velocity programming</li>
+<li>Accent and slide</li>
+<li>Gate control</li>
+<li>Swing</li>
+<li>Per-step probability</li>
+<li>Euclidean pattern generation</li>
+<li>Arpeggiation</li>
+<li>Pattern-based composition</li>
+<li>Temporal composition</li>
+<li>Independent modulation sequencing</li>
+<li>Collective modulation activation sequencing</li>
+<li>Live parameter automation</li>
+<li>Automation recording and playback</li>
+<li>Macro automation</li>
+<li>XY parameter morphing</li>
+<li>Clock-synchronised processes</li>
+<li>Randomised modulation behaviour</li>
+<li>Interacting rhythmic and timbral structures</li>
+</ul>
+<p>Musical sequences can interact with independent modulation sequences and overarching activation patterns, allowing relatively simple musical input to produce extensive and evolving sonic structures.</p>
+<p>Algorithmic composition within Mosaic refers to the interaction of programmed musical processes, mathematical relationships and configurable probability.</p>
+</details>
+<details><summary>09. Multidimensional Parameter Morphing</summary>
+<p>Mosaic incorporates multidimensional parameter manipulation through performance macros and XY snapshot morphing.</p>
+<ul>
+<li>Performance controls</li>
+<li>Macro-based parameter grouping</li>
+<li>Simultaneous multi-parameter manipulation</li>
+<li>Four-corner XY snapshot morphing</li>
+<li>Dynamic interpolation between parameter states</li>
+<li>Live macro automation</li>
+<li>Automation recording and playback</li>
+<li>Modulation-driven parameter transformation</li>
+<li>Performance snapshots</li>
+<li>Preset-specific macro configurations</li>
+</ul>
+<p>These systems facilitate continuous transitions between complex synthesis states rather than restricting performance to isolated parameter adjustments.</p>
+</details>
+<details><summary>10. Granular &amp; Nonlinear Signal Processing</summary>
+<p>Granular processing extends Mosaic's synthesis environment into the temporal restructuring and transformation of audio.</p>
+<p>Combined with nonlinear waveshaping, mathematical synthesis and the modulation architecture, granular processing provides additional opportunities for spectral fragmentation, textural construction and evolving sonic behaviour.</p>
+<ul>
+<li>Processing methodologies</li>
+<li>Granular audio processing</li>
+<li>Wavefolding</li>
+<li>Nonlinear waveshaping</li>
+<li>Saturation</li>
+<li>Frequency shifting</li>
+<li>Ring modulation</li>
+<li>Harmonic distortion</li>
+<li>Temporal signal transformation</li>
+<li>Dynamic spectral manipulation</li>
+</ul>
+</details>
+<details><summary>11. Effects &amp; Spatial Processing Architecture</summary>
+<p>Mosaic incorporates an extensive integrated effects architecture supporting timbral transformation, spatial construction, rhythmic processing and performance manipulation.</p>
+<ul>
+<li>Modulation and transformation</li>
+<li>Phaser</li>
+<li>Chorus</li>
+<li>Tremolo</li>
+<li>Stereo modulation</li>
+<li>Rotary effects</li>
+<li>Ring modulation</li>
+<li>Frequency shifting</li>
+<li>Formant-based effects</li>
+<li>Temporal and spatial processing</li>
+<li>Delay</li>
+<li>Multi-tap delay</li>
+<li>Reverb</li>
+<li>Shimmer</li>
+<li>Spatial diffusion</li>
+<li>Stereo field manipulation</li>
+<li>Tape-style modulation</li>
+<li>Feedback-based processing</li>
+<li>Performance effects</li>
+<li>Dub siren generation</li>
+<li>Saturation and drive</li>
+<li>Waveshaping</li>
+<li>Bit-crushing</li>
+<li>Dynamic filtering</li>
+<li>Rhythmic effects manipulation</li>
+<li>Master processing</li>
+<li>Equalisation</li>
+<li>Spectral balancing</li>
+<li>Compression</li>
+<li>Limiting</li>
+<li>Stereo output processing</li>
+</ul>
+<p>The effects architecture functions as an extension of the wider synthesis and performance environment, supporting both conventional processing and experimental sonic transformation.</p>
+</details>
+<details><summary>12. Bass Music &amp; Genre-Specific Synthesis</summary>
+<p>Mosaic incorporates dedicated synthesis configurations and performance systems for bass-oriented electronic music.</p>
+<ul>
+<li>Bass synthesis methodologies</li>
+<li>Reese synthesis</li>
+<li>FM growl synthesis</li>
+<li>Sub-bass generation</li>
+<li>Detuned oscillator stacking</li>
+<li>Resonant spectral movement</li>
+<li>Nonlinear bass processing</li>
+<li>Rhythmic modulation</li>
+<li>Macro-controlled bass transformation</li>
+</ul>
+<p>Dedicated performance configurations facilitate the manipulation of growl, Reese character, sub weight and upper harmonic intensity.</p>
+<p>These capabilities extend across drum &amp; bass, jungle, dub, breaks, psychedelic electronic music and experimental bass synthesis.</p>
+</details>
+<details><summary>13. Live Performance Environment</summary>
+<p>Mosaic is designed as both an exploratory sound design environment and an expressive performance instrument.</p>
+<ul>
+<li>Performance capabilities</li>
+<li>Real-time synthesis manipulation</li>
+<li>Live macro control</li>
+<li>XY performance morphing</li>
+<li>Live automation recording</li>
+<li>MIDI input architecture</li>
+<li>Arpeggiation</li>
+<li>Sequenced performance</li>
+<li>Probabilistic musical processes</li>
+<li>Independent modulation sequencing</li>
+<li>Performance snapshots</li>
+<li>Audio capture processing</li>
+<li>Computer keyboard and on-screen keyboard input</li>
+<li>Mouse and touch interaction</li>
+</ul>
+<p>The combination of synthesis, sequencing and modulation enables Mosaic to function as a self-contained performance workstation without requiring an external DAW to provide its principal automation and compositional processes.</p>
+</details>
+<details><summary>14. Visualisation &amp; Spectral Analysis</summary>
+<p>Mosaic incorporates real-time visual feedback and analytical tools for examining waveform behaviour, harmonic content, spectral activity and modulation processes.</p>
+<ul>
+<li>Analysis and visualisation</li>
+<li>Stereo oscilloscope</li>
+<li>Frequency spectrum analyser</li>
+<li>Logarithmic frequency representation</li>
+<li>Configurable FFT resolution</li>
+<li>Peak-hold analysis</li>
+<li>Frequency and pitch identification</li>
+<li>Harmonic visualisation</li>
+<li>Wavetable visualisation</li>
+<li>Mathematical waveform visualisation</li>
+<li>LFO waveform representation</li>
+<li>Modulation sequence visualisation</li>
+<li>Interactive XY performance feedback</li>
+</ul>
+<p>These systems support both analytical sound design and exploratory interaction with synthesis processes.</p>
+</details>
+<details><summary>15. Preset Architecture &amp; Sound Library</summary>
+<p>Mosaic incorporates an extensive factory sound library spanning multiple synthesis methodologies, musical genres and performance configurations.</p>
+<ul>
+<li>Preset categories</li>
+<li>Signature</li>
+<li>Bass</li>
+<li>Lead</li>
+<li>Pad</li>
+<li>Pluck</li>
+<li>Atmosphere</li>
+<li>Sequence</li>
+<li>Genre</li>
+<li>Effects</li>
+<li>Experimental</li>
+<li>Factory</li>
+<li>Preset management</li>
+<li>Factory and user preset banks</li>
+<li>Search and categorisation</li>
+<li>Favourites and ratings</li>
+<li>Similar-preset discovery</li>
+<li>Preset-specific macro assignments</li>
+<li>Modulation routing configurations</li>
+<li>Sequencer configurations</li>
+<li>Performance mappings</li>
+<li>Controlled randomisation and mutation</li>
+<li>Preset import and export</li>
+<li>Complete user-bank export</li>
+<li>Versioned preset backups</li>
+<li>Autosave and recovery</li>
+<li>Undo and redo</li>
+<li>Performance snapshots</li>
+</ul>
+<p>Presets can encompass complex synthesis configurations, modulation relationships, temporal arrangements and performance states, rather than simply storing static oscillator and filter parameters.</p>
+<p>User presets are stored locally through browser-native storage. Important presets and user banks should be exported before clearing browser data.</p>
+</details>
+<details><summary>16. Technical &amp; DSP Architecture</summary>
+<p>The browser-native edition of Mosaic is maintained as a self-contained HTML instrument integrating JavaScript, CSS, Web Audio and AudioWorklet DSP processing.</p>
+<ul>
+<li>Technical implementation</li>
+<li>Self-contained HTML distribution</li>
+<li>Browser-native synthesis</li>
+<li>Web Audio API</li>
+<li>AudioWorklet synthesis processing</li>
+<li>AudioWorklet granular processing</li>
+<li>Dedicated audio capture processing</li>
+<li>Audio rendering-thread DSP execution</li>
+<li>Integrated synthesis and effects routing</li>
+<li>Independent synthesis voice management</li>
+<li>Browser-native preset storage</li>
+<li>IndexedDB storage architecture</li>
+<li>Local storage caching</li>
+<li>Web MIDI input implementation</li>
+<li>Responsive desktop and mobile interface architecture</li>
+</ul>
+<p>The single-file architecture is an intentional development and distribution choice, preserving portability, accessibility and the evolutionary continuity of the instrument.</p>
+<p>Mosaic requires no conventional installation process or external software to access its browser-native synthesis environment.</p>
+</details>
+<details><summary>17. Creative Applications</summary>
+<p>Mosaic's architectural breadth supports a diverse range of musical, experimental and performance applications.</p>
+<ul>
+<li>Experimental sound design</li>
+<li>Mathematical synthesis exploration</li>
+<li>Ambient and atmospheric composition</li>
+<li>Cinematic soundscapes</li>
+<li>Evolving drones and textures</li>
+<li>Algorithmic composition</li>
+<li>Probabilistic musical structures</li>
+<li>Polyrhythmic modulation</li>
+<li>Dub and reggae</li>
+<li>Jungle and drum &amp; bass</li>
+<li>Breakbeat and bass music</li>
+<li>Psychedelic electronic music</li>
+<li>Progressive and experimental electronic music</li>
+<li>World and devotional music</li>
+<li>Live instrumental integration</li>
+<li>Improvisational electronic performance</li>
+</ul>
+</details>
+<details><summary>18. Browser Compatibility &amp; Operation</summary>
+<p>Mosaic is accessible directly through a compatible web browser.</p>
+<p>Chromium-based browsers, including Chrome and Edge, constitute the primary development environment.</p>
+<ul>
+<li>Getting started</li>
+</ul>
+<p>Launch Continuum Mosaic.</p>
+<p>Activate the audio engine using the on-screen audio control.</p>
+<p>Select a factory preset or construct an independent synthesis configuration.</p>
+<p>Explore the synthesis engines, modulation architecture, sequencing and performance systems.</p>
+<p>Browser audio activation requires an initial user interaction.</p>
+<p>Processing requirements vary according to polyphony, active synthesis engines, modulation complexity and effects configurations.</p>
+<p>Begin at a moderate listening level when exploring experimental synthesis, resonance, feedback and nonlinear processing.</p>
+</details><p><a href="presets.html">Explore presets ↗</a></p></section><section class="section shell" id="download" aria-label="Continuum Mosaic installation and compatibility"><h2>Mosaic VST3 Plugin</h2><div class="hero-install"><span class="hero-install-label">Install</span><div class="dl-block"><div class="category" id="version" data-repo="stefanoPollina/MOSAIC_PLUGIN" data-setup="Mosaic-Windows-Setup.exe">Version 0.1.0.69 · VST3 + standalone app · Windows 10 / 11 · macOS, also AU</div></div></div><div class="actions"><a class="btn primary" href="https://github.com/stefanoPollina/MOSAIC_PLUGIN/releases/latest/download/Mosaic-Windows-Setup.exe">Download for Windows</a><a class="btn" href="https://github.com/stefanoPollina/MOSAIC_PLUGIN/releases/latest/download/Mosaic-Windows-Plugins.zip">Windows ZIP</a><a class="btn" href="https://github.com/stefanoPollina/MOSAIC_PLUGIN/releases/latest/download/Mosaic-macOS.zip">Download for Mac</a></div>
 <p class="intro">The installer puts Mosaic.vst3 in C:\Program Files\Common Files\VST3 and the standalone app in Program Files. The zip holds the same files to copy by hand. Works in any DAW that loads VST3 plugins, such as Ableton Live, FL Studio, Cubase, Bitwig Studio, Reaper and Studio One; on a Mac also Logic and GarageBand; not Pro Tools (AAX only). On a Mac (macOS 11 or later, Apple Silicon or Intel) the zip holds Mosaic.vst3, Mosaic.component (Audio Unit), the standalone app, the manual and a short install note. On Windows it needs the Microsoft WebView2 runtime, already on Windows 11 and most up-to-date Windows 10 PCs. All releases: <a href="https://github.com/stefanoPollina/MOSAIC_PLUGIN/releases">GitHub</a>. Free to download. If it earns a place in your sessions, <a href="https://ko-fi.com/continuum_mosaic" rel="noopener noreferrer" target="_blank">a tip on Ko-fi ↗</a> helps keep it growing.</p>
 <p class="note"><strong>“Windows protected your PC”?</strong> Click <em>More info</em>, then <em>Run anyway</em>. Windows shows this for installers from small independent developers that are not yet signed with Microsoft; it goes away as more people download. To skip it altogether, use the ZIP: copy the Mosaic.vst3 folder from it into C:\Program Files\Common Files\VST3 and rescan. Windows only checks programs you run, not plugins your DAW loads.</p>
 <p class="note"><strong>Mac saying it “can’t be opened”?</strong> This early build isn’t signed by Apple yet, so macOS blocks it until you allow it once. Copy the files as the install note in the zip says, then open Terminal and paste the line from that note. For the standalone app, you can instead open it once, then go to System Settings → Privacy &amp; Security → <em>Open Anyway</em>.</p>
 <div class="made-by"><div><strong>1 · Close your DAW</strong><span>Then run the installer. On a Mac, unzip and copy the files as the install note says.</span></div><div><strong>2 · Rescan plugins</strong><span>In your DAW's plugin settings. Ableton: Preferences → Plug-Ins → Rescan. FL Studio: Options → Manage plugins → Find installed plugins.</span></div><div><strong>3 · Load it on an instrument track</strong><span>Play it from a keyboard or the piano roll. It follows your project's tempo and transport.</span></div><div><strong>4 · Save your project</strong><span>The sound is stored with the project. Your own presets and banks are kept between sessions.</span></div></div>
 <p class="bench">Early build: the sound engine is checked against the browser version, but the plugin is still being tried in real sessions. Prefer to try it first? <a href="https://stefanopollina.github.io/mosaic_subtractive_fm/" rel="noopener noreferrer" target="_blank">Play Mosaic in your browser ↗</a></p>
 <p class="bench browser-tip">Runs best in Chrome or Edge on a recent computer. If the sound crackles, set the AUDIO menu to STEADY and reload, or download the plugin, which uses your audio interface directly.</p>
-</section><section class="end"><div class="shell"><h2>Make something that didn't exist yesterday.</h2><p>Independent instruments, made by ear and shared openly. The next sound is yours to discover.</p><p class="support-line">Everything here is free and stays free. If it’s useful to you, you can <a href="https://ko-fi.com/continuum_mosaic" rel="noopener noreferrer" target="_blank">support development on Ko-fi ↗</a></p><div class="footer-row"><span>© 2026 CONTINUUM · Instruments by Stefano</span></div></div></section></main><footer class="shell"><nav class="navlinks" aria-label="Footer navigation"><a href="presets.html">Presets</a></nav></footer><script>
+</section><section class="shell story"><h2>Development and release status</h2><details><summary>19. Development &amp; Release Status</summary>
+<p>Continuum Mosaic is an actively developed, advanced browser-native synthesis and performance workstation.</p>
+<p>Its HTML edition incorporates an extensive multi-engine synthesis architecture, hierarchical temporal modulation, mathematical synthesis, probabilistic sequencing and interdependent compositional processes.</p>
+<p>The development and release programme encompasses:</p>
+<ul>
+<li>Architectural refinement</li>
+<li>DSP optimisation</li>
+<li>Runtime validation</li>
+<li>Technical integrity and stability testing</li>
+<li>Closed pre-release evaluation</li>
+<li>Independent musician and producer feedback</li>
+<li>Functional refinement</li>
+<li>Final regression and release validation</li>
+</ul>
+<p>The formal public release will follow the completion of technical validation, independent creative evaluation and subsequent refinements.</p>
+</details></section><section class="end"><div class="shell"><h2>Make something that didn't exist yesterday.</h2><p>Independent instruments, made by ear and shared openly. The next sound is yours to discover.</p><p class="support-line">Everything here is free and stays free. If it’s useful to you, you can <a href="https://ko-fi.com/continuum_mosaic" rel="noopener noreferrer" target="_blank">support development on Ko-fi ↗</a></p><div class="footer-row"><span>© 2026 CONTINUUM · Instruments by Stefano</span></div></div></section></main><footer class="shell"><nav class="navlinks" aria-label="Footer navigation"><a href="presets.html">Presets</a></nav></footer><script>
 (()=>{const previews=[...document.querySelectorAll('.visual[data-src]')];const loaded=new WeakSet();const activated=new WeakSet();function fit(box){const iframe=box.querySelector('iframe');if(!iframe)return;const w=box.clientWidth;const h=box.clientHeight;const isFold=box.dataset.name==='FOLD SPACE / INDRA’S NET';const scale=Math.min(w/1440,h/(isFold?740:810));iframe.style.transform=`scale(${scale})`;iframe.style.left=`${Math.max(0,(w-1440*scale)/2)}px`;iframe.style.top=isFold?`${(h-740*scale)/2-215*scale}px`:`${Math.max(0,(h-810*scale)/2)}px`;}function load(box,force=false){const frame=box.querySelector('iframe');if(loaded.has(box)&&!force)return;if(!loaded.has(box))loaded.add(box);const state=box.querySelector('.preview-state');const button=state.querySelector('button');state.hidden=false;button.hidden=true;frame.classList.remove('ready');frame.addEventListener('load',()=>{frame.classList.add('ready');state.hidden=true;fit(box)},{once:true});frame.src=box.dataset.name==='SABRE' ? box.dataset.src + (box.dataset.src.includes('?') ? '&' : '?') + 'continuum_refresh=' + Date.now() : box.dataset.src;fit(box);setTimeout(()=>{if(!frame.classList.contains('ready')){state.querySelector('span').textContent='The preview may be taking longer than expected.';button.hidden=false;button.textContent='Try loading again';button.onclick=()=>load(box,true)}},13000)}if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){load(e.target);observer.unobserve(e.target)}})},{rootMargin:'0px 0px'});previews.forEach((x,i)=>{if(i===0)load(x);else observer.observe(x)})}else{previews.slice(0,2).forEach(x=>load(x))}previews.forEach(box=>{const reload=box.closest('.visual-wrap')?.querySelector('.reload-preview');if(reload)reload.onclick=()=>load(box,true);const activate=box.querySelector('.preview-activate');if(activate)activate.onclick=()=>load(box,true)});const resize=()=>previews.forEach(fit);window.addEventListener('resize',resize,{passive:true});if('ResizeObserver'in window){const ro=new ResizeObserver(entries=>entries.forEach(e=>fit(e.target)));previews.forEach(x=>ro.observe(x))}})();
 </script><script>
 (()=>{
