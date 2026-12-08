@@ -536,7 +536,7 @@ header{background:#f4f4f1f2;border-color:#d9d9d3}
 
 
 /* Finish incomplete final grid row without empty placeholder slots. */
-#projects .project-grid > .project:last-child:not([hidden]) { grid-column: 1 / -1; }
+#projects .project-grid > .grid-filler{background:var(--paper);margin:0 -1px -1px 0;pointer-events:none}
 
 
 /* Catalogue cards remain on the original consistent grid; full views use one shared overlay. */
@@ -1018,4 +1018,6 @@ const tick=()=>{const n=Math.max(0,Math.floor((Date.now()-start)/1000));c.textCo
 const pct=n/total*100;p.textContent=n?pct.toExponential(2).replace('e-','×10⁻').replace(/(\d+)$/,d=>d.split('').map(x=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[x]).join('')):'0'};
 tick();setInterval(tick,1000)})();</script>
 <script>(()=>{const dl=document.querySelector('.dl'),b=dl&&dl.querySelector('.dl-toggle');if(!b)return;const set=o=>{dl.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();set(!dl.classList.contains('open'))});document.addEventListener('click',e=>{if(!dl.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)})})();</script>
-</body></html>
+<script>(function(){var g=document.querySelector('.project-grid');if(!g)return;var f=document.createElement('div');f.className='grid-filler';f.setAttribute('aria-hidden','true');
+function fill(){if(f.parentNode)f.remove();var n=[].filter.call(g.querySelectorAll('.project'),function(c){return !c.hidden}).length,cols=getComputedStyle(g).gridTemplateColumns.split(' ').length,r=n%cols;if(r){f.style.gridColumn='span '+(cols-r);g.appendChild(f)}}
+document.querySelectorAll('.filter').forEach(function(b){b.addEventListener('click',function(){setTimeout(fill,0)})});addEventListener('resize',fill);fill()})();</script></body></html>
