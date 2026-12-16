@@ -195,3 +195,5 @@ details.fold.small>summary .chev{font-size:16px}
 .verify a{color:var(--amber)}
 .verify span{color:var(--hi);font-weight:600}
 .eyebrow .nw{white-space:nowrap}
+/* wordmark: faux extended, 110% wide (the layout box is widened to match so nothing overlaps) */
+.brand{display:inline-block;transform:scaleX(1.1);transform-origin:left center;margin-right:1.05em}
