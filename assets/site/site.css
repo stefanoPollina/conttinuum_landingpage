@@ -190,3 +190,4 @@ details.fold.small>summary .chev{font-size:16px}
 .verify{font-variant-numeric:tabular-nums;font-size:14px!important;padding:12px 14px;border:1px solid var(--line2);border-radius:10px;background:var(--panel)}
 .verify a{color:var(--amber)}
 .verify span{color:var(--hi);font-weight:600}
+.eyebrow .nw{white-space:nowrap}
