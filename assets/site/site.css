@@ -168,3 +168,25 @@ details.fold.small>summary .chev{font-size:16px}
 
 /* phone: tour page names swipe sideways */
 @media (max-width:640px){.tour-pages{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}.tour-pages::-webkit-scrollbar{display:none}.tour-pages button{flex:none}}
+
+/* old card write-ups: galleries and feature sections */
+.fold-body .sabre-views-heading{margin:18px 0 10px;font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--mute)}
+.fold-body .sabre-views-heading span{font-weight:400;letter-spacing:0;margin-left:8px}
+.fold-body .sabre-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:16px;margin:0 0 12px}
+.fold-body figure{margin:0}
+.fold-body .sabre-image-button{display:block;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.fold-body .sabre-image-button img{width:100%;height:auto}
+.fold-body figcaption{margin-top:8px;font-size:14px;color:var(--soft)}
+.fold-body figcaption strong{color:var(--hi);margin-right:6px}
+.fold-body .sabre-feature{margin:0 0 6px}
+
+/* Rack: the vast sum */
+.big-sum{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center}
+.big-sum .figure{font-family:var(--head);font-size:clamp(88px,12vw,150px);line-height:.9;letter-spacing:-.06em;color:#fff;flex:none}
+.big-sum .figure sup{font-size:.42em;color:var(--amber);vertical-align:.95em;margin-left:.04em;letter-spacing:-.02em}
+.big-sum .txt{flex:1 1 420px;display:flex;flex-direction:column;gap:12px}
+.big-sum p{margin:0;font-size:16px;line-height:1.65;color:var(--soft)}
+.big-sum strong{color:var(--hi)}
+.verify{font-variant-numeric:tabular-nums;font-size:14px!important;padding:12px 14px;border:1px solid var(--line2);border-radius:10px;background:var(--panel)}
+.verify a{color:var(--amber)}
+.verify span{color:var(--hi);font-weight:600}

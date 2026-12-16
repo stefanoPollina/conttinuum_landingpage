@@ -89,3 +89,17 @@
   showSlide(0);
   tick();
 })();
+
+// The Listener's counter: seconds since 21:20 GMT on 17 November 2026, against all 8^64 rack layouts.
+(function () {
+  var c = document.getElementById('verify-count'), p = document.getElementById('verify-pct');
+  if (!c) return;
+  var start = Date.UTC(2026, 10, 17, 21, 20, 0), total = 6.277101735386681e57;
+  function tick() {
+    var n = Math.max(0, Math.floor((Date.now() - start) / 1000));
+    c.textContent = n.toLocaleString('en-GB');
+    var pct = n / total * 100;
+    p.textContent = n ? pct.toExponential(2).replace('e-', '×10⁻').replace(/(\d+)$/, function (d) { return d.split('').map(function (x) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[x]; }).join(''); }) : '0';
+  }
+  tick(); setInterval(tick, 1000);
+})();
